@@ -231,4 +231,4 @@ GitHub: [@khouloudhadji](https://github.com/khouloudhadji)
 No license has been selected yet. All rights are reserved by the author unless a license is added to this repository.
 =======
 Intelligent Phishing Detection &amp; Threat Intelligence Platform
->>>>>>> 817716142b8c92b12d40b1612bce541d9dcc788d
+
