@@ -1,0 +1,39 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.pytest_cache/
+.venv/
+.venv-*/
+venv/
+ENV/
+*.egg-info/
+
+# Local databases and generated reports
+*.db
+*.sqlite
+*.sqlite3
+backend/report.json
+backend/report.pdf
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+*.log
+logs/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

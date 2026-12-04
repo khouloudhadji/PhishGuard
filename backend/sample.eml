@@ -1,0 +1,16 @@
+From: security@company.com
+To: user@example.com
+Reply-To: attacker@example.net
+Subject: Urgent account verification
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Dear customer,
+
+Your account requires verification.
+
+Please visit:
+http://192.0.2.10/login/verify
+
+Thank you,
+Security Team
